@@ -18,7 +18,7 @@
             --success: #10B981;
             --text-primary: #FFFFFF;
             --text-secondary: #9CA3AF;
-            --text-tertiary: #6B7280;
+            --text-tertiary: #7d838f;
             --border: #374151;
         }
         html { scroll-behavior: smooth; }
@@ -196,8 +196,10 @@
             .page-content p, .page-content li { font-size: 18.5px; }
         }
 </style>
+<link rel="stylesheet" href="a11y.css">
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to main content</a>
 
 <nav>
     <div class="nav-inner">
@@ -208,6 +210,7 @@
         <a href="index.html" class="nav-back">&larr; Back to Home</a>
     </div>
 </nav>
+<main id="main" tabindex="-1">
 
 <div class="page-content">
     <div class="page-header">
@@ -333,7 +336,7 @@
         </div>
     </div>
 </div>
-
+</main>
 <footer>
     <p>&copy; 2026 CDL Practice Test. All rights reserved. | <a href="index.html">Home</a> | <a href="privacy.html">Privacy Policy</a> | <a href="terms.html">Terms of Use</a></p>
 </footer>
